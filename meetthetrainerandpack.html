@@ -192,6 +192,14 @@ main { overflow: hidden; }
     html { scroll-behavior: auto; }
     *, *:before, *:after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+    
+/* Move Stark's picture crop higher on desktop */
+@media (min-width: 768px) {
+    #stark > img {
+        object-position: center top;
+    }
+}
+    
 </style>
 
 </head>
