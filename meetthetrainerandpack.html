@@ -1,0 +1,460 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet Becky Pelley, the trainer behind One Paw at a Time, and get to know the dogs who are part of the One Paw pack.">
+    <meta name="author" content="One Paw at a Time">
+    <title>Meet the Trainer &amp; Pack | One Paw at a Time</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700;900&amp;display=swap" rel="stylesheet">
+    <link href="onepaw.css" rel="stylesheet">
+    <link href="bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="onepaw2.css">
+    <link href="onepaw3.css" rel="stylesheet">
+
+<style>
+:root {
+    --op-ink: #252b35;
+    --op-muted: #667080;
+    --op-accent: #5AC2F5;
+    --op-accent-dark: #59C4FA;
+    --op-cream: #fbf8f4;
+    --op-line: #e9e2da;
+    --op-shadow: 0 18px 50px rgba(37, 43, 53, .09);
+}
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body {
+    color: var(--op-ink);
+    background: #fff;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.75;
+}
+main { overflow: hidden; }
+
+.site-header {
+    min-height: 360px;
+    padding: 95px 0 85px !important;
+    text-align: center !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+       background:
+      radial-gradient(ellipse at 15% 15%, #59c4fa95, transparent 30%),
+      radial-gradient(ellipse at 90% 85%, #59c4fa95, transparent 36%),
+      linear-gradient(135deg, #fbf8f4 0%, #f5eee7 100%);
+}
+
+.site-header .container,
+.site-header .row {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+}
+
+.site-header .col-lg-10 {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center !important;
+}
+
+.site-header h1 {
+    width: 100%;
+    display: block;
+    text-align: center !important;
+    margin: 0 auto;
+}
+
+.site-header h1 span {
+    display: block;
+    text-align: center !important;
+}
+
+.page-intro {
+    max-width: 700px;
+    margin: 22px auto 0 !important;
+    text-align: center !important;
+}
+.section-padding { padding: 88px 0 !important; }
+#trainer { background: #fff; }
+#trainer .trainer-layout {
+    background: var(--op-cream);
+    border: 1px solid var(--op-line);
+    border-radius: 26px;
+    padding: clamp(22px, 4vw, 48px);
+    box-shadow: var(--op-shadow);
+}
+.section-kicker {
+    display: inline-block;
+    color: var(--op-accent);
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+#trainer h2, #pack h2 {
+    color: var(--op-ink);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    letter-spacing: -.045em;
+    font-weight: 800;
+    margin-bottom: 20px !important;
+}
+#trainer .trainer-photo {
+    width: 100%;
+    max-height: 590px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 19px;
+    box-shadow: 0 12px 35px rgba(37,43,53,.13);
+}
+#trainer .large-paragraph, #pack .large-paragraph {
+    color: #505966;
+    font-size: 1rem;
+    line-height: 1.9;
+    font-weight: 400;
+    margin: 0;
+}
+#trainer .large-paragraph strong, #pack .large-paragraph strong { font-weight: 400; }
+.trainer-motto {
+    margin-top: 26px;
+    padding: 18px 22px;
+    border-left: 4px solid var(--op-accent);
+    background: #fff;
+    border-radius: 0 12px 12px 0;
+    color: var(--op-accent-dark);
+    font-size: 1.08rem;
+    font-weight: 700;
+}
+#pack { background: var(--op-cream); }
+#pack .pack-heading { text-align: center; margin-bottom: 38px; }
+#pack .pack-heading p {
+    color: var(--op-muted);
+    max-width: 650px;
+    margin: 0 auto;
+}
+#pack .accordion { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+#pack .accordion-item {
+    border: 1px solid var(--op-line) !important;
+    border-radius: 18px !important;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 8px 26px rgba(37,43,53,.045);
+    margin: 0 !important;
+}
+#pack .accordion-button {
+    min-height: 76px;
+    padding: 22px 25px !important;
+    color: var(--op-ink) !important;
+    background: #fff !important;
+    font-size: 1.08rem;
+    font-weight: 750;
+    box-shadow: none !important;
+}
+#pack .accordion-button:after { filter: sepia(.5) saturate(1.5); }
+#pack .accordion-button:not(.collapsed) {
+    color: var(--op-accent-dark) !important;
+    background: #fffaf6 !important;
+}
+#pack .accordion-collapse { border-top: 1px solid #f0ebe5; }
+#pack .accordion-item img {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    background: #f1ece6;
+}
+#pack .accordion-body { padding: 24px 26px 28px !important; }
+#pack .memorial-heading {
+    margin-top: 80px !important;
+    text-align: center;
+}
+#pack .memorial-intro {
+    text-align: center;
+    color: var(--op-muted);
+    margin: -8px auto 26px;
+    max-width: 650px;
+}
+#accordionMemorial { max-width: 850px; margin: 0 auto; }
+#accordionMemorial .accordion-item { border-color: #e7d8d3 !important; }
+#accordionMemorial .accordion-button { background: #fbf5f2 !important; }
+#accordionMemorial .accordion-button:not(.collapsed) { color: #794336 !important; }
+.site-footer {
+    padding: 65px 0 45px !important;
+    background: #252b35 !important;
+    color: rgba(255,255,255,.78);
+}
+.site-footer h5, .site-footer h6 { letter-spacing: .1em; font-weight: 800; }
+.site-footer a { color: rgba(255,255,255,.86); text-decoration: none; }
+.site-footer a:hover { color: #e6a58c; }
+.site-footer .social-icon { display: flex; gap: 14px; padding: 0; }
+.site-footer .social-icon li { list-style: none; }
+.site-footer .social-icon img { width: 42px; height: 42px; object-fit: contain; }
+.site-footer p { font-size: .9rem; line-height: 1.8; }
+.footer-menu { gap: 8px 18px; padding: 0; }
+.footer-menu-item { list-style: none; }
+@media (max-width: 991.98px) {
+    .navbar-brand img { width: 88px !important; height: 88px !important; }
+    .navbar-collapse { padding: 12px 0; }
+    .navbar .nav-link { padding: 9px 0 !important; }
+}
+@media (max-width: 767.98px) {
+    .site-header { min-height: 280px; padding: 70px 0 58px !important; }
+    .section-padding { padding: 58px 0 !important; }
+    #pack .accordion { grid-template-columns: 1fr; gap: 15px; }
+    #trainer .trainer-layout { border-radius: 18px; }
+    #trainer .trainer-photo { max-height: 430px; }
+    #pack .accordion-button { padding: 18px 20px !important; }
+    #pack .accordion-body { padding: 20px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *:before, *:after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+</style>
+
+</head>
+
+<body>
+<main>
+        <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <a class="navbar-brand" href="index.html">
+                        <img src="onepaw-logo.jpg" style="width:150px; height:150px" alt="One Paw At A Time Dog Training">
+                    </a>
+
+                    <div class="d-lg-none">
+                    
+                    </div>
+
+                       <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">Home</a>
+                            </li>
+
+         <li class="nav-item">
+                                <a class="nav-link" href="meetthepackandbecky.html">Meet The Trainer & Pack</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://onepawdogtrainer.com/shop.html#!/Classes-and-Services/c/183959540">Classes & Services</a>
+                            </li>
+
+                             <li class="nav-item">
+                                <a class="nav-link" href="https://onepawdogtrainer.com/shop.html#!/RawChoice-Dog-and-Cat-Food/c/183959543">Raw Food</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="reviews.html">Reviews</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="partners.html">Partners</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+
+         
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <br>
+            <br>
+            <br>
+
+    <header class="site-header section-padding d-flex justify-content-center align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 col-12">
+                    <h1>
+                        <span class="d-block text-primary">Meet the</span>
+                        <span class="d-block text-dark">Trainer &amp; Pack</span>
+                    </h1>
+                    <p class="page-intro">Get to know the person behind One Paw at a Time and the dogs who help make every day of training a little more special.</p>
+                    <div class="mt-4 d-flex justify-content-center flex-wrap gap-3">
+                        <a class="btn btn-outline-dark rounded-pill px-4 py-2" href="#trainer">Meet Becky</a>
+                        <a class="btn btn-outline-dark rounded-pill px-4 py-2" href="#pack">Meet the Pack</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="trainer" class="section-padding">
+        <div class="container">
+            <div class="trainer-layout">
+            <div class="row align-items-center g-lg-5">
+                <div class="col-12">
+                    <span class="section-kicker">The person behind One Paw</span>
+                    <h2 class="mb-4">Meet the Trainer</h2>
+                </div>
+                <div class="col-lg-5 col-12 mb-4">
+                    <img src="mtt.jpg" class="img-fluid trainer-photo" alt="Becky Pelley, founder and trainer at One Paw at a Time">
+                </div>
+                <div class="col-lg-7 col-12">
+                    <p class="large-paragraph">
+                        <strong>One Paw at a Time was created by Becky Pelley in January of 2020. I grew up surrounded by dogs and animals but my passion for dog training began at age 13 with my little Shih-Poo Chloe. Chloe was your typical out of control puppy. Nippy, jumpy, would not settle down and would chew on EVERYTHING! I grew up with a Chow Chow named Sheba who was an already trained family dog, so Chloe was a huge change for me. Seeing how frustrated I was not being able to control a little 5 lb puppy, I took to the internet and searched my local library for any information I could on raising and training a puppy. From there I taught myself how to create a relationship with my dog and teach solid boundaries and obedience. I was just getting started. Having Chloe decently well trained at this point, it had me curious. How many more people out there were like me. Super frustrated because they cannot create a relationship with their dog. I started doing more research and reaching out to local trainers in my area for more knowledge and training. From the age of 13 through 18 I was reading as much as I could about dog behaviour in my spare time and shadowing trainers to help expand my skills. I then felt like I was ready to share my knowledge and experience with others. I landed an amazing job at PetSmart and became head trainer for 2 1/2 years. I absolutely loved my job at Petsmart and it was very hard for me to make the decision to leave. However I knew I could offer more. The decision to open up my own business was not an easy one. I knew it would be hard getting started but I knew I had lots to offer in the dog community. I wanted to use my skills and knowledge to its full advantage. Reactive dogs, fearful dogs, or aggressive dogs I knew I could help. I train all breeds of any age. I also took a course to improve my skills to train dogs for service work. I can train psychiatric, PTSD and diabetic alert service dogs. I currently own 3 amazing dogs named Stark, Balto and Togo. They help me everyday become a better trainer and improve my knowledge on our canine companions. My family and friends have also played a huge role in my business. Their support has pushed me to continue to thrive for success and given many ideas on how to make One Paw a successful business. I would also not be where I am today without the continued support from each and everyone of my clients. One Paw at a Time is now a fully established dog training business and growing! I offer in-home private lessons, day training programs and much more! My passion is to help build a relationship between owners and their dogs to enjoy a long happy life together! My motto is if you don’t train the dog, don’t blame them!</strong>
+                    </p>
+                    <div class="trainer-motto">“If you don’t train me, don’t blame me!”</div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pack" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="pack-heading">
+                        <span class="section-kicker">The four-legged team</span>
+                        <h2 class="mb-3">Meet the One Paw Pack</h2>
+                        <p>These are the dogs who are part of the One Paw family and play their own role in training, learning and everyday adventures.</p>
+                    </div>
+
+                    <div class="accordion" id="accordionPack">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingBalto">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#balto" aria-expanded="false" aria-controls="balto">
+                                    Meet Balto!
+                                </button>
+                            </h3>
+                            <div id="balto" class="accordion-collapse collapse" aria-labelledby="headingBalto" data-bs-parent="#accordionPack">
+                                <img src="balto1.JPG" class="img-fluid" alt="Balto, one of the One Paw dogs">
+                                <div class="accordion-body">
+                                    <p class="large-paragraph">Balto is my spicy, sweet and crazy boy with a spectacular personality and stellar obedience. Balto is the oldest of my two German Shepherds. Balto is one amazing dog and is a great help with all day training and daycare clients. He is confident and is always on his toes for the next activity. He is not afraid of anything and goes along for the ride! Show him a new command and he picks it up in seconds. He is also being trained in the sport of IGP. He is always watching my back. Don’t let this fool you though, he will melt at your feet and he will always be ready with a ball for you to throw. Balto loves all people, kids, dogs and small animals. He especially loves my rabbit Otis. Balto is also trained in the sport of dock diving and absolutely loves the water. Balto is nothing short of a sweetheart. Balto also has travelled all over the East Coast. He is a perfect gentleman wherever we go and no adventure or terrain is too much for him! Nothing phases him and he's ready for action!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingStark">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stark" aria-expanded="false" aria-controls="stark">
+                                    Meet Stark!
+                                </button>
+                            </h3>
+                            <div id="stark" class="accordion-collapse collapse" aria-labelledby="headingStark" data-bs-parent="#accordionPack">
+                                <img src="stark1.JPG" class="img-fluid" alt="Stark, one of the One Paw dogs">
+                                <div class="accordion-body">
+                                    <p class="large-paragraph">Stark is a fun, excitable, high energy boy! He LOVES learning new things and his favorite things in the world are tug toys and food! He is highly social with all people and dogs but focuses well when any distraction is present. You will mainly see Stark in most classes as our main demo dog and performing at shows! Stark is a dock diver and is well rounded in freestyle and tricks. He is also learning the sport of agility and has a few starter titles! He knows to focus on the task at hand and when it is time to have free play. My boy loves to play in the water in the summer and also enjoys his hikes all year round. Stark is extremely well rounded in helping all our clients. He trains other dogs proper social behaviours and also shows people a new perspective on Dalmatians as a breed. He does not have a mean bone in his body and is always a social and well mannered gentleman. Stark is fully public access trained and is well rounded on planes, trains, buses and many other modes of transport. He has been to many training seminars and also shows around crowds and performed many obedience and trick shows. Stark has also done a lot of travelling. He is a fantastic companion and will also snuggle up for hours. He truly is a one of kind!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingTogo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#togo" aria-expanded="false" aria-controls="togo">
+                                    Meet Togo!
+                                </button>
+                            </h3>
+                            <div id="togo" class="accordion-collapse collapse" aria-labelledby="headingTogo" data-bs-parent="#accordionPack">
+                                <img src="drako.JPG" class="img-fluid" alt="Togo, one of the One Paw dogs">
+                                <div class="accordion-body">
+                                    <p class="large-paragraph">Togo is our crazy lovable boy and he is always ready for action! Togo is a young talented dog and he is younger brother to Balto. He is one of the quickest learners I have had and is very stable with his obedience and exposure training. He is a quick, tough, goofy dog which makes for fun adventures and training. We always make the joke that he would go straight through a brick wall and not even think twice! He will do absolutely anything for his ball and be warned if you start a game of fetch! Togo will be your best friend! Togo is extremely social with all people, dogs, cats and small animals. He knows when to be chill and when to focus. He is one of our go to demo dogs and can be seen at classes or shows. Togo is always ready to go and is the sweetest boy around. He is always looking to please the handler or will occupy himself when needed. Togo is learning the sport of agility, dock diving and freestyle. He is titled in dock diving and has a rising future ahead of him with his sports career. He has lots to offer and is always the spark of conversation!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingJarvis">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#jarvis" aria-expanded="false" aria-controls="jarvis">
+                                    Meet Jarvis!
+                                </button>
+                            </h3>
+                            <div id="jarvis" class="accordion-collapse collapse" aria-labelledby="headingJarvis" data-bs-parent="#accordionPack">
+                                <img src="jarvis.jpg" class="img-fluid" alt="Jarvis, the youngest member of the One Paw pack">
+                                <div class="accordion-body">
+                                    <p class="large-paragraph">Jarvis is our youngest pack member born on October 17, 2025. Currently, he is only 15 weeks of age, but maturing and growing fast!
+
+Jarvis spends his days as a happy go lucky puppy, causing mischief and loving every minute of it. He is eager to train and learn, and when not actively training, he occupies himself with his toys or bones. Jarvis is learning areas as he can and cannot go while also being socialized with his other housemates (cats, rabbit and bird). He is learning lots of things from his older brothers and has bonded 100% with Stark!
+
+Stark and Jarvis will eventually be a dancing duo! Jarvis will be learning freestyle tricks and learning to perform with his older brother Stark! He will also be in dock diving and I might make him a scent detection dog as well. He has a very big and bright future ahead of him, and I am excited to be there every minute of it.
+
+Fun facts about Jarvis! He was only born with hearing in his right ear. This does not seem to phase him at all! He also has an extra vertebrae in his tail, which gives it a slight bendy and unique appearance! He is not Jarvis without his quirks!
+
+Jarvis will slowly be introduced to classes as he matures. You will likely see him a lot more around the 5 to 6 month mark as he gets more obedience under his belt to be able to learn from his brothers, and how to help others as well!
+
+Jarvis!
+Galloping Angels Follow the Light</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="memorial-heading">Always Remembered</h2>
+                    <p class="memorial-intro">Forever part of the One Paw story.</p>
+                    <div class="accordion" id="accordionMemorial">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingRaiven">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#raiven" aria-expanded="false" aria-controls="raiven">
+                                    Meet Raiven
+                                </button>
+                            </h3>
+                            <div id="raiven" class="accordion-collapse collapse" aria-labelledby="headingRaiven" data-bs-parent="#accordionMemorial">
+                                <img src="raiven.JPEG" class="img-fluid" alt="Raiven, remembered as part of the One Paw family">
+                                <div class="accordion-body">
+                                    <p class="large-paragraph">Raiven was a force of nature and was my absolute world. She was taken early from us at six years of age, but she lived every single day to the fullest! Raiven knew a spectacular amount of commands along with tricks, and competed in many sports. She was also a fully trained service dog for myself for PTSD and heart rate response. She was always by my side and always ready for adventures and I can’t think of one moment we were apart. She went to Florida, the East Coast, camping and much more. Her absolute favourite thing was the water and going on hikes. You could just see a pure bliss in her eyes whenever we were on a trail. She helped raise Stark and Balto and I see so much of what she taught them every day and I am so thankful. She will forever remain in my heart. Raiven’s paw print is the paw that you see in our logo. The silhouette in the middle is Balto. Raiven will forever be the One Paw moving us forward! Rest in peace, my baby girl. Until we meet again.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3 col-10 me-auto mb-4">
+                <div class="col-lg-3 col-4">
+                    <h5 class="text-white mb-3">Follow Us</h5>
+                    <ul class="social-icon">
+                        <li><a href="https://www.facebook.com/onepawdogtrainer" aria-label="One Paw at a Time on Facebook"><img src="fblogo.jpg" alt="Facebook"></a></li>
+                        <li><a href="https://www.instagram.com/onepawk9/" aria-label="One Paw at a Time on Instagram"><img src="instalogo.jpg" alt="Instagram"></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-8">
+                <h6 class="text-white mb-3">One Paw at a Time</h6>
+                <p><a href="tel:4166299972">416-629-9972</a></p>
+                <p><a href="mailto:onepawdogtrainer@gmail.com">onepawdogtrainer@gmail.com</a></p>
+                <p>SERVICING MILLBROOK-PETERBOROUGH &amp; KAWARTHA LAKES-HALIBURTON COUNTY-COBOURG-PORT HOPE DURHAM REGION-GTA-BELLEVILLE-KINGSTON-RENFREW-OTTAWA-HUNTSVILLE &amp; MORE</p>
+            </div>
+
+            <div class="col-lg-5 col-8">
+                <h6 class="text-white mb-3">Menu</h6>
+                <ul class="footer-menu d-flex flex-wrap">
+                    <li class="footer-menu-item"><a href="index.html" class="footer-menu-link">Home</a></li>
+                    <li class="footer-menu-item"><a href="about.html" class="footer-menu-link">Meet the Trainer &amp; Pack</a></li>
+                    <li class="footer-menu-item"><a href="https://onepawdogtrainer.com/shop.html#!/Classes-and-Services/c/183959540" class="footer-menu-link">Classes &amp; Services</a></li>
+                    <li class="footer-menu-item"><a href="https://onepawdogtrainer.com/shop.html#!/RawChoice-Dog-and-Cat-Food/c/183959543" class="footer-menu-link">Raw Food</a></li>
+                    <li class="footer-menu-item"><a href="reviews.html" class="footer-menu-link">Reviews</a></li>
+                    <li class="footer-menu-item"><a href="partners.html" class="footer-menu-link">Partners</a></li>
+                    <li class="footer-menu-item"><a href="contact.html" class="footer-menu-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="jquery.min.js"></script>
+<script src="bootstrap.bundle.min.js"></script>
+<script src="Headroom.js"></script>
+<script src="jQuery.headroom.js"></script>
+<script src="slick.min.js"></script>
+<script src="custom.js"></script>
+
+
+</body></html>
